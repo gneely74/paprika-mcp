@@ -1,0 +1,38 @@
+{
+  "name": "@mcgilly17/paprika-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Paprika Recipe Manager - read, create, and update recipes, meals, and grocery lists",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "paprika-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "paprika",
+    "recipes",
+    "model-context-protocol"
+  ],
+  "author": "mcgilly17",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
